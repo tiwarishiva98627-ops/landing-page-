@@ -1,0 +1,120 @@
+  <style>
+
+*{
+      margin:0; padding:0;
+       box-sizing:border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+ }
+
+    @keyframes slideInFromTop {
+    0% {
+    transform: translateY(-50%); 
+    opacity: 0;
+ }
+  100% {
+    transform: translateY(0); 
+    opacity: 1;
+  }
+}
+
+.animated-element {
+    animation: slideInFromTop 1s ease-out forwards;
+    opacity: 0;
+
+}
+    body{ color:#333; 
+        line-height:1.6; }
+
+    
+    nav{
+      background:#444; 
+      color:#ffffff;
+      display:flex; 
+      justify-content:space-between;
+      padding:20px 90px;
+      align-items:center;
+
+    }
+    nav .logo{ 
+        font-weight:700;
+        font-size:50px; }
+    nav { style:none; 
+        display:flex;
+        gap:20px; }
+    nav a{
+        color:#ffffff;
+        text-decoration:none;
+        font-weight:700; 
+        transition:color .2s;
+    }
+    nav a:hover{ color:#ffffff; }
+
+    
+    .hero{
+        display:flex; 
+        align-items:center; 
+        justify-content:space-between;
+        background:#4d4b4b;
+        color:#fff; 
+        padding:80px 10%; 
+        min-height:70vh;
+    }
+    .hero-text h1{ 
+        font-size:40px; 
+        margin-bottom:15px;
+     }
+    .hero-text p{ 
+        max-width:500px; 
+        margin-bottom:20px; 
+    }
+    .btn{
+        background:#4ea3ff; 
+        color:#fff; 
+        text-decoration:none;
+        padding:12px 22px; 
+        border-radius:8px;
+        font-weight:600; 
+        display:inline-block;
+    }
+    .btn:hover{ 
+        background:#1d8cff; 
+    }
+
+    .hero img{
+        width:300px; 
+        border-radius:10px; 
+        box-shadow:0 8px 25px rgba(0,0,0,.25);
+    }
+    
+    
+    .about{
+        display:flex; 
+        gap:40px; 
+        padding:60px 10%; 
+        align-items:center;
+        background:#f9f9f9;
+    }
+    .about img{
+        width:250px; 
+        border-radius:12px; 
+        box-shadow:0 8px 22px rgba(0,0,0,.15);
+    }
+    .about h2{ 
+        margin-bottom:15px; 
+        font-size:26px; 
+    }
+    .about p{ 
+        margin-bottom:20px; 
+    }
+    @media(max-width:900px)
+    {
+      .hero{ 
+        flex-direction:column; 
+        text-align:center; 
+    }
+      .about{ 
+        flex-direction:column; 
+        text-align:center; 
+    }
+    }
+  </style>

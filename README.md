@@ -1,2 +1,2 @@
-# landing-page-
-this is a landing page 
+# Landing-Page
+This is a  Landing Page.
